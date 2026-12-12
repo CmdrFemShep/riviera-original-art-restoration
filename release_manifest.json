@@ -1,0 +1,368 @@
+{
+  "format": 1,
+  "version": "1.0.0",
+  "repository": "CmdrFemShep/riviera-original-art-restoration",
+  "tested_build": "15612042",
+  "archives": {
+    "data.bin": {
+      "original_sha256": "08107f885c2d7e9a232af63e422eda355aeb66820040b9abb9e40a7abf5bce43",
+      "expected_modded_sha256": "19133965fdb8be94e692a4ca6a79eb6db8b198688af9ba42db525981b7b2648b"
+    },
+    "data_en.bin": {
+      "original_sha256": "b161cb33f3861795fa1be1d5f2ab4bcf4943bd0df7845b17dc4f35e15dc7bd37",
+      "expected_modded_sha256": "917ff055e9543cebf2258cafd930dcc7246b31e835d995cbab3d1b213de4535f"
+    }
+  },
+  "portraits": {
+    "asset_name": "Riviera-HD-Portraits-v1.0.0.zip",
+    "download_url": "https://github.com/CmdrFemShep/riviera-original-art-restoration/releases/download/v1.0.0/Riviera-HD-Portraits-v1.0.0.zip",
+    "sha256": "b22892717d5406d03bc51f24f04694b916d6841485df264860a621f29d019c90",
+    "files": [
+      {
+        "path": "data/bustup/0112.webp",
+        "zip_path": "portraits/data/bustup/0112.webp",
+        "sha256": "280288fc9a378a27a40a2622861042bac9049fad52aaa4f87d5f9c7d8c9ea165"
+      },
+      {
+        "path": "data/bustup/0112_2.webp",
+        "zip_path": "portraits/data/bustup/0112_2.webp",
+        "sha256": "280288fc9a378a27a40a2622861042bac9049fad52aaa4f87d5f9c7d8c9ea165"
+      },
+      {
+        "path": "data/bustup/0113.webp",
+        "zip_path": "portraits/data/bustup/0113.webp",
+        "sha256": "89708434f8dd19c1fa1b4d2b333a8c92cca47d3f85e5d03a37e0039d82be7946"
+      },
+      {
+        "path": "data/bustup/0113_2.webp",
+        "zip_path": "portraits/data/bustup/0113_2.webp",
+        "sha256": "89708434f8dd19c1fa1b4d2b333a8c92cca47d3f85e5d03a37e0039d82be7946"
+      },
+      {
+        "path": "data/bustup/0212.webp",
+        "zip_path": "portraits/data/bustup/0212.webp",
+        "sha256": "b763a62ff579829b53938c6b0b4c8e41db6d69eeb236a9fbba7422dd52a87bae"
+      },
+      {
+        "path": "data/bustup/0212_2.webp",
+        "zip_path": "portraits/data/bustup/0212_2.webp",
+        "sha256": "b763a62ff579829b53938c6b0b4c8e41db6d69eeb236a9fbba7422dd52a87bae"
+      },
+      {
+        "path": "data/bustup/0213.webp",
+        "zip_path": "portraits/data/bustup/0213.webp",
+        "sha256": "8a8cbba5b7d02dd6b7d8ce869b50081dee96dc5772d14af429e358d4894670e4"
+      },
+      {
+        "path": "data/bustup/0213_2.webp",
+        "zip_path": "portraits/data/bustup/0213_2.webp",
+        "sha256": "8a8cbba5b7d02dd6b7d8ce869b50081dee96dc5772d14af429e358d4894670e4"
+      },
+      {
+        "path": "data/bustup/0312.webp",
+        "zip_path": "portraits/data/bustup/0312.webp",
+        "sha256": "ab9391db3aa33cedcb65453de72b184802278df9b3a7170a4892de9abf3794c9"
+      },
+      {
+        "path": "data/bustup/0312_2.webp",
+        "zip_path": "portraits/data/bustup/0312_2.webp",
+        "sha256": "ab9391db3aa33cedcb65453de72b184802278df9b3a7170a4892de9abf3794c9"
+      },
+      {
+        "path": "data/bustup/0313.webp",
+        "zip_path": "portraits/data/bustup/0313.webp",
+        "sha256": "62f18c95156667a47596c914a23db00fd99e90a77e951e2aeebb0517286bcd73"
+      },
+      {
+        "path": "data/bustup/0313_2.webp",
+        "zip_path": "portraits/data/bustup/0313_2.webp",
+        "sha256": "62f18c95156667a47596c914a23db00fd99e90a77e951e2aeebb0517286bcd73"
+      },
+      {
+        "path": "data/bustup/0412.webp",
+        "zip_path": "portraits/data/bustup/0412.webp",
+        "sha256": "f3b76cd6d98daa3c22db0032d07fd4912adbd61a9083639e311d02a76bd1b1de"
+      },
+      {
+        "path": "data/bustup/0412_2.webp",
+        "zip_path": "portraits/data/bustup/0412_2.webp",
+        "sha256": "f3b76cd6d98daa3c22db0032d07fd4912adbd61a9083639e311d02a76bd1b1de"
+      },
+      {
+        "path": "data/bustup/0413.webp",
+        "zip_path": "portraits/data/bustup/0413.webp",
+        "sha256": "80c54d9c7d43a1d72c10518cbbb13ad4be464c13127997dd3fedcfe1e87c04a7"
+      },
+      {
+        "path": "data/bustup/0413_2.webp",
+        "zip_path": "portraits/data/bustup/0413_2.webp",
+        "sha256": "80c54d9c7d43a1d72c10518cbbb13ad4be464c13127997dd3fedcfe1e87c04a7"
+      },
+      {
+        "path": "data/bustup/1201.webp",
+        "zip_path": "portraits/data/bustup/1201.webp",
+        "sha256": "9f289edef914e8dc6b91e8534faf7193860f2a36eea5013e18124a0afc763606"
+      },
+      {
+        "path": "data/bustup/1201_2.webp",
+        "zip_path": "portraits/data/bustup/1201_2.webp",
+        "sha256": "9f289edef914e8dc6b91e8534faf7193860f2a36eea5013e18124a0afc763606"
+      },
+      {
+        "path": "data/bustup/1202.webp",
+        "zip_path": "portraits/data/bustup/1202.webp",
+        "sha256": "9f289edef914e8dc6b91e8534faf7193860f2a36eea5013e18124a0afc763606"
+      },
+      {
+        "path": "data/bustup/1301.webp",
+        "zip_path": "portraits/data/bustup/1301.webp",
+        "sha256": "a35218eae400746ec774d4ed4d1382d812b882fed14c1cb6aaebd50eb7eebe41"
+      },
+      {
+        "path": "data/bustup/1301_2.webp",
+        "zip_path": "portraits/data/bustup/1301_2.webp",
+        "sha256": "a35218eae400746ec774d4ed4d1382d812b882fed14c1cb6aaebd50eb7eebe41"
+      },
+      {
+        "path": "data/bustup/1302.webp",
+        "zip_path": "portraits/data/bustup/1302.webp",
+        "sha256": "a35218eae400746ec774d4ed4d1382d812b882fed14c1cb6aaebd50eb7eebe41"
+      },
+      {
+        "path": "data/bustup/1501.webp",
+        "zip_path": "portraits/data/bustup/1501.webp",
+        "sha256": "383ae7c9950641151ac4c9430a1e1a6ae3af5fddb4d5530e2f014a1e48ef24d1"
+      },
+      {
+        "path": "data/bustup/1501_2.webp",
+        "zip_path": "portraits/data/bustup/1501_2.webp",
+        "sha256": "383ae7c9950641151ac4c9430a1e1a6ae3af5fddb4d5530e2f014a1e48ef24d1"
+      },
+      {
+        "path": "data/bustup/1502.webp",
+        "zip_path": "portraits/data/bustup/1502.webp",
+        "sha256": "383ae7c9950641151ac4c9430a1e1a6ae3af5fddb4d5530e2f014a1e48ef24d1"
+      },
+      {
+        "path": "data/bustup/1801.webp",
+        "zip_path": "portraits/data/bustup/1801.webp",
+        "sha256": "80e38325a4eb154c460a48f1c42f7a877e64a01bfee5ba31df8e6323fbee3be6"
+      },
+      {
+        "path": "data/bustup/1801_2.webp",
+        "zip_path": "portraits/data/bustup/1801_2.webp",
+        "sha256": "80e38325a4eb154c460a48f1c42f7a877e64a01bfee5ba31df8e6323fbee3be6"
+      },
+      {
+        "path": "data/bustup/1802.webp",
+        "zip_path": "portraits/data/bustup/1802.webp",
+        "sha256": "80e38325a4eb154c460a48f1c42f7a877e64a01bfee5ba31df8e6323fbee3be6"
+      },
+      {
+        "path": "data/bustup/2301.webp",
+        "zip_path": "portraits/data/bustup/2301.webp",
+        "sha256": "3fb6afd8228b25d847ede1fbd7751e3b1307f100aa5b3eeebd3e37d456977aa9"
+      },
+      {
+        "path": "data/bustup/2301_2.webp",
+        "zip_path": "portraits/data/bustup/2301_2.webp",
+        "sha256": "3fb6afd8228b25d847ede1fbd7751e3b1307f100aa5b3eeebd3e37d456977aa9"
+      },
+      {
+        "path": "data/bustup/2302.webp",
+        "zip_path": "portraits/data/bustup/2302.webp",
+        "sha256": "3fb6afd8228b25d847ede1fbd7751e3b1307f100aa5b3eeebd3e37d456977aa9"
+      },
+      {
+        "path": "data/bustup_s/0112.webp",
+        "zip_path": "portraits/data/bustup_s/0112.webp",
+        "sha256": "d6e8f90b12e59835d1b1e41dba74667ee89f0c8aea20a30b60a4774679a23805"
+      },
+      {
+        "path": "data/bustup_s/0112_2.webp",
+        "zip_path": "portraits/data/bustup_s/0112_2.webp",
+        "sha256": "d6e8f90b12e59835d1b1e41dba74667ee89f0c8aea20a30b60a4774679a23805"
+      },
+      {
+        "path": "data/bustup_s/0113.webp",
+        "zip_path": "portraits/data/bustup_s/0113.webp",
+        "sha256": "2287624f6f23f0d67a6caa6cbd8bc36db298c0345978253bc0b5f937aab07338"
+      },
+      {
+        "path": "data/bustup_s/0113_2.webp",
+        "zip_path": "portraits/data/bustup_s/0113_2.webp",
+        "sha256": "2287624f6f23f0d67a6caa6cbd8bc36db298c0345978253bc0b5f937aab07338"
+      },
+      {
+        "path": "data/bustup_s/0212.webp",
+        "zip_path": "portraits/data/bustup_s/0212.webp",
+        "sha256": "e25da90b9a1c2e95bab8f79e54bb86f49ad3a672ebbaa604e95933cc4b9d1fb5"
+      },
+      {
+        "path": "data/bustup_s/0212_2.webp",
+        "zip_path": "portraits/data/bustup_s/0212_2.webp",
+        "sha256": "e25da90b9a1c2e95bab8f79e54bb86f49ad3a672ebbaa604e95933cc4b9d1fb5"
+      },
+      {
+        "path": "data/bustup_s/0213.webp",
+        "zip_path": "portraits/data/bustup_s/0213.webp",
+        "sha256": "cb1bb3c61e0b674fa4f5c49ab97c4dc511afb0af141d3d7fb5ee5bd0b80dcdd9"
+      },
+      {
+        "path": "data/bustup_s/0213_2.webp",
+        "zip_path": "portraits/data/bustup_s/0213_2.webp",
+        "sha256": "cb1bb3c61e0b674fa4f5c49ab97c4dc511afb0af141d3d7fb5ee5bd0b80dcdd9"
+      },
+      {
+        "path": "data/bustup_s/0312.webp",
+        "zip_path": "portraits/data/bustup_s/0312.webp",
+        "sha256": "5c7fa4f6f028656e20dff21f2c3f1bef71a3017fd593208daceda55b1703cc33"
+      },
+      {
+        "path": "data/bustup_s/0312_2.webp",
+        "zip_path": "portraits/data/bustup_s/0312_2.webp",
+        "sha256": "5c7fa4f6f028656e20dff21f2c3f1bef71a3017fd593208daceda55b1703cc33"
+      },
+      {
+        "path": "data/bustup_s/0313.webp",
+        "zip_path": "portraits/data/bustup_s/0313.webp",
+        "sha256": "aa87ab6c42da3cc5f3a72dbe43683917230e10785e2e137d97039011bbc4b3d8"
+      },
+      {
+        "path": "data/bustup_s/0313_2.webp",
+        "zip_path": "portraits/data/bustup_s/0313_2.webp",
+        "sha256": "aa87ab6c42da3cc5f3a72dbe43683917230e10785e2e137d97039011bbc4b3d8"
+      },
+      {
+        "path": "data/bustup_s/0412.webp",
+        "zip_path": "portraits/data/bustup_s/0412.webp",
+        "sha256": "afa19e395c89569bb97677a40e2b687415435eb64bd066ffa7525befd1f35f99"
+      },
+      {
+        "path": "data/bustup_s/0412_2.webp",
+        "zip_path": "portraits/data/bustup_s/0412_2.webp",
+        "sha256": "afa19e395c89569bb97677a40e2b687415435eb64bd066ffa7525befd1f35f99"
+      },
+      {
+        "path": "data/bustup_s/0413.webp",
+        "zip_path": "portraits/data/bustup_s/0413.webp",
+        "sha256": "7e436a55d97f2543817802050bcc92a82a0c402afd607bd5d1baf1f1a567930d"
+      },
+      {
+        "path": "data/bustup_s/0413_2.webp",
+        "zip_path": "portraits/data/bustup_s/0413_2.webp",
+        "sha256": "7e436a55d97f2543817802050bcc92a82a0c402afd607bd5d1baf1f1a567930d"
+      },
+      {
+        "path": "data/bustup_s/1201.webp",
+        "zip_path": "portraits/data/bustup_s/1201.webp",
+        "sha256": "3a194e2a3c57c4a49abe7a439f34ce16d475ee148fdbd62c49d33b5648016cf9"
+      },
+      {
+        "path": "data/bustup_s/1201_2.webp",
+        "zip_path": "portraits/data/bustup_s/1201_2.webp",
+        "sha256": "3a194e2a3c57c4a49abe7a439f34ce16d475ee148fdbd62c49d33b5648016cf9"
+      },
+      {
+        "path": "data/bustup_s/1202.webp",
+        "zip_path": "portraits/data/bustup_s/1202.webp",
+        "sha256": "3a194e2a3c57c4a49abe7a439f34ce16d475ee148fdbd62c49d33b5648016cf9"
+      },
+      {
+        "path": "data/bustup_s/1301.webp",
+        "zip_path": "portraits/data/bustup_s/1301.webp",
+        "sha256": "8f8f497e2b807e0ab09616873d5d5324b74dc2087415d39e2c11d3f1340503ae"
+      },
+      {
+        "path": "data/bustup_s/1301_2.webp",
+        "zip_path": "portraits/data/bustup_s/1301_2.webp",
+        "sha256": "8f8f497e2b807e0ab09616873d5d5324b74dc2087415d39e2c11d3f1340503ae"
+      },
+      {
+        "path": "data/bustup_s/1302.webp",
+        "zip_path": "portraits/data/bustup_s/1302.webp",
+        "sha256": "8f8f497e2b807e0ab09616873d5d5324b74dc2087415d39e2c11d3f1340503ae"
+      },
+      {
+        "path": "data/bustup_s/1501.webp",
+        "zip_path": "portraits/data/bustup_s/1501.webp",
+        "sha256": "8eb69a33b74215cc131d865a638a8f2309ae624f942e977a17a8edebc8b28532"
+      },
+      {
+        "path": "data/bustup_s/1501_2.webp",
+        "zip_path": "portraits/data/bustup_s/1501_2.webp",
+        "sha256": "8eb69a33b74215cc131d865a638a8f2309ae624f942e977a17a8edebc8b28532"
+      },
+      {
+        "path": "data/bustup_s/1502.webp",
+        "zip_path": "portraits/data/bustup_s/1502.webp",
+        "sha256": "8eb69a33b74215cc131d865a638a8f2309ae624f942e977a17a8edebc8b28532"
+      },
+      {
+        "path": "data/bustup_s/1801.webp",
+        "zip_path": "portraits/data/bustup_s/1801.webp",
+        "sha256": "d184e487046560fa7fe548684c3b86842b1e1b70cb927620b304eaf1eac691e6"
+      },
+      {
+        "path": "data/bustup_s/1801_2.webp",
+        "zip_path": "portraits/data/bustup_s/1801_2.webp",
+        "sha256": "d184e487046560fa7fe548684c3b86842b1e1b70cb927620b304eaf1eac691e6"
+      },
+      {
+        "path": "data/bustup_s/1802.webp",
+        "zip_path": "portraits/data/bustup_s/1802.webp",
+        "sha256": "d184e487046560fa7fe548684c3b86842b1e1b70cb927620b304eaf1eac691e6"
+      },
+      {
+        "path": "data/bustup_s/2301.webp",
+        "zip_path": "portraits/data/bustup_s/2301.webp",
+        "sha256": "8240eee3d0db6a6c4b3f55a88cd413d07422f8ec2fe6312a789b3bc94a62b910"
+      },
+      {
+        "path": "data/bustup_s/2301_2.webp",
+        "zip_path": "portraits/data/bustup_s/2301_2.webp",
+        "sha256": "8240eee3d0db6a6c4b3f55a88cd413d07422f8ec2fe6312a789b3bc94a62b910"
+      },
+      {
+        "path": "data/bustup_s/2302.webp",
+        "zip_path": "portraits/data/bustup_s/2302.webp",
+        "sha256": "8240eee3d0db6a6c4b3f55a88cd413d07422f8ec2fe6312a789b3bc94a62b910"
+      }
+    ]
+  },
+  "native_cgs": [
+    {
+      "target_package": "data/event/e_psp_13.pck",
+      "target_image": "e_psp_13.webp",
+      "source_package": "data/event/e_11.pck",
+      "source_image": "e_11.webp"
+    },
+    {
+      "target_package": "data/event/e_psp_14.pck",
+      "target_image": "e_psp_14.webp",
+      "source_package": "data/event/e_11.pck",
+      "source_image": "e_11.webp"
+    },
+    {
+      "target_package": "data/event/e_psp_15.pck",
+      "target_image": "e_psp_15.webp",
+      "source_package": "data/event/e_15.pck",
+      "source_image": "e_15.webp"
+    },
+    {
+      "target_package": "data/event/e_psp_16.pck",
+      "target_image": "e_psp_16.webp",
+      "source_package": "data/event/e_15.pck",
+      "source_image": "e_15.webp"
+    }
+  ],
+  "native_thumbnails": {
+    "package": "data/event/extra.pck",
+    "replacements": {
+      "ext01/e_psp_13.webp": "ext01/ext1_14.webp",
+      "ext01/e_psp_14.webp": "ext01/ext1_14.webp",
+      "ext01/e_psp_15.webp": "ext01/ext1_18.webp",
+      "ext01/e_psp_16.webp": "ext01/ext1_18.webp"
+    }
+  }
+}
