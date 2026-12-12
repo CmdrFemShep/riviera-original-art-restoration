@@ -45,12 +45,6 @@ After installation, the four previews match the restored artwork:
 
 ![Restored gallery thumbnails](gallery-after.png)
 
-The two restored full-size illustrations:
-
-![First restored illustration in the Steam gallery](restored-first-scene.png)
-
-![Second restored illustration in the Steam gallery](restored-second-scene.png)
-
 ## Scope and verification
 
 Tested on the **English Steam build 15612042**, game version **1.0.3**. The restored scenes, dialogue portraits, smooth outlines, full-size gallery images, and matching thumbnails were checked in-game. The gallery screenshot shows 92/92 CGs on the tester's save; installing the mod does **not** unlock them.
