@@ -56,3 +56,4 @@ Some Steam-only NPC reaction slots reuse that NPC's single original PSP bath exp
 Original game and artwork: **STING** and the respective rights holders. PSP source portraits were externally enhanced with Venice AI; transparency repair, fitting, contour refinement, archive work, and verification were completed with Codex assistance. Container format research benefited from [caribbeansc/riviera-i18n's format documentation](https://github.com/caribbeansc/riviera-i18n/blob/main/docs/specs/SPEC-001-containers.md).
 
 This is an unofficial fan restoration. The game and its original artwork remain the property of their respective rights holders.
+This page does NOT contain the game please support the developers and buy the game through Steam!
